@@ -21,26 +21,17 @@ Ce projet permet de gérer un site web de restaurant avec plusieurs fonctionnali
 - Affichage des plats et menus
 - Page de réservation
 - Panier de commandes
-
-
-
-
-
-
-
-
 - Page contact
 - Interface simple et moderne
 
-## Auteur
-
-Asmae Askhatir
-
-## Lien GitHub
-
-https://github.com/askhatirasmae1/gestion-restaurant-project
 
 🎥 Démonstration Vidéo
+
+
+https://github.com/user-attachments/assets/5665b9a2-8806-4eb2-938c-3a6a5b95d117
+
+
+
 
 
 
